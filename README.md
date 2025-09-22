@@ -9,7 +9,6 @@ This repository contains **comprehensive notes to master Git (Command Line) and 
 
 I created these notes while learning from **industry-standard courses and expert tutorials**, ensuring accuracy and practical depth. These are my **personal curated notes**, but open for everyone who wants to learn Git & GitHub effectively.
 
----
 
 ## 📖 Table of Contents
 - [Why This Repo?](#-why-this-repo)
@@ -18,16 +17,14 @@ I created these notes while learning from **industry-standard courses and expert
 - [How to Use These Notes](#-how-to-use-these-notes)
 - [Contributing, License & Author](#-contributing-license--author)
 
----
 
 ## 💡 Why This Repo?
 - Beginners often struggle with Git & GitHub commands.  
 - Tutorials are great, but notes give you a **quick reference & revision guide**.  
 - These notes are created after **hands-on practice** and learning from **multiple trusted sources**.  
 - If you want to **confidently use Git and GitHub** in your projects, these notes will help you.
-- Also, is has good amount of information on **GitHub Platform's Features**.
+- Also, it has a good amount of information on **GitHub Platform's Features**.
 
----
 
 ## ✅ Topics Covered
 - Introduction to Git & GitHub  
@@ -42,7 +39,6 @@ I created these notes while learning from **industry-standard courses and expert
 - Advanced Git Commands & Debugging  
 - Working with `.gitignore` and GitHub Actions (basics)  
 
----
 
 ## 📚 Learning Resources
 These notes are based on highly credible learning materials:
@@ -54,14 +50,12 @@ These notes are based on highly credible learning materials:
 
 I studied and practiced from these sources, and converted the learning into **clear, structured notes**.
 
----
 
 ## 🛠️ How to Use These Notes
 - Clone this repository:  
   ```bash
   git clone https://github.com/your-username/your-repo-name.git
 
----
 
 ## 🤝 Contributing, 📜 License & 🙌 Author
 
@@ -73,7 +67,6 @@ Contributions are welcome! If you’d like to improve these notes:
 4. **Push** to the branch (`git push origin feature-branch`)  
 5. Open a **Pull Request** 🚀  
 
----
 
 ### 📜 License
 This project is licensed under the **MIT License** – you are free to:  
@@ -82,13 +75,13 @@ This project is licensed under the **MIT License** – you are free to:
 - ✅ Modify and improve them  
 - ⚠️ Just remember to give **proper attribution**  
 
----
 
 ### 🙌 Author
-**Kashif Maqbool**  
+**KASHIF MAQBOOL JOIYA**  
 🎓 Data Analyst & Data Scientist | Aspiring AI Engineer  
 💻 Passionate about Open Source, Data Science, Big Data, and AI Systems  
 
 🌐 Connect with me:  
-- [https://github.com/KashifMaqbool)  
-- [https://www.linkedin.com/in/kashif-maqbool-joiya-390747209/)  
+- [GitHub](https://github.com/KashifMaqbool)  
+- [LinkedIn](https://www.linkedin.com/in/kashif-maqbool-joiya-390747209/)
+- [Email](km9924173@gmail.com) 
